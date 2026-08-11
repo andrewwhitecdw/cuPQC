@@ -20,7 +20,7 @@ SRCS = $(wildcard *.cu)
 TARGETS=$(patsubst %.cu,%,$(SRCS))
 
 $(TARGETS): %: %.cu
-	$(NVCC) $(NVCC_FLAGS) -L$(CUPQC_LIB_DIR) -lcupqc-hash  -o $@ $<  -I$(COMMONDX_INCLUDE_DIR) -I$(CUPQC_INCLUDE_DIR) 
+	$(NVCC) $(NVCC_FLAGS) -L$(CUPQC_LIB_DIR) -o $@ $<  -lcupqc-hash -I$(COMMONDX_INCLUDE_DIR) -I$(CUPQC_INCLUDE_DIR) 
 .PHONY: all clean
 
 all: $(TARGETS) 
