@@ -27,6 +27,8 @@
 #include <iomanip>
 #include <iostream>
 #include <random>
+#include <algorithm>
+#include <string>
 
 #include <hash.hpp>
 
