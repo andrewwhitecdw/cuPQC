@@ -73,7 +73,7 @@ __global__ void generate_sub_tree_kernel(tree<MERKLE::Size, HASH, uint32_t> merk
  */
 __global__ void generate_final_tree_kernel(tree<MERKLE::Size, HASH, uint32_t> merkle, uint32_t* root)
 {
-    HASH hash;
+    HASH hash{};
     tree<FINAL_MERKLE::Size, HASH, uint32_t> merkle_final;
     const size_t left_overs = merkle.size - merkle_final.size;
     merkle_final.nodes = merkle.nodes + left_overs * merkle.digest_size;
