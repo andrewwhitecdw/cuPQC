@@ -71,7 +71,7 @@ int main([[maybe_unused]] int argc, [[maybe_unused]] char* argv[]) {
 
     // Generate sample input data (field elements)
     for (size_t i = 0; i < in_len; i++) {
-        msg[i] = i % cupqc_common::BabyBearPrime;
+        msg[i] = i % cupqc_common::KoalaBearPrime;
     }
     
     std::cout << "========================================\n";
